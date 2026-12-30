@@ -1,0 +1,6 @@
+paddlepaddle>=3.0
+paddleocr>=3.7
+opencv-contrib-python
+numpy
+pillow
+onnxruntime
